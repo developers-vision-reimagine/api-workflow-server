@@ -16,7 +16,7 @@ export default async function handler(req, res) {
 
   try {
     const apiParams = {
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-6',
       max_tokens: 2048,
       messages: [{
         role: 'user',
